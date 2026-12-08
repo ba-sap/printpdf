@@ -16,7 +16,7 @@ edition = "2021"
 [dependencies]
 # minimum dependencies
 lopdf = { version = "0.42.0", default-features = false, features = [
-    "pom_parser",
+    "nom_parser",
 ] }
 owned_ttf_parser = { version = "0.19.0", default-features = false }
 time = { version = "0.3.25", default-features = false, features = ["std"] }
