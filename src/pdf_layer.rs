@@ -458,7 +458,7 @@ impl PdfLayerReference {
             } else {
                 // For built-in fonts, we selected the WinAnsiEncoding, see the Into<LoDictionary>
                 // implementation for BuiltinFont.
-                lopdf::Document::encode_text(Some("WinAnsiEncoding"), &text)
+                lopdf::Document::encode_text(&lopdf::Encoding::SimpleEncoding(b"WinAnsiEncoding"), &text)
             }
         };
 
